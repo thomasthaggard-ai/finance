@@ -1,0 +1,15 @@
+# Binaries and source documents stay local (/workspace/finance), never in this repo (AGENTS.md section 5)
+*.pdf
+*.PDF
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.heic
+*.webp
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.zip
+*.ics
