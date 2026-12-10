@@ -6,7 +6,10 @@ Built Wed Dec 9, 2026, from the truck conversation, the `ashling-house` repo, an
 
 ## Start here
 - `TRACKER.md`: **everything Thomas asked for**, open, waiting and done
+- `SYNC.md`: the facts both agents work from, and the one open question to Thomas
 - `AGENTS.md`: rules for Claude and Grok, key dates
+- `GROK_RUNBOOK.md`: how this repo works, mail watch, branches and PRs
+- `HEALTH.md`: pointer to the overarching health rules in life-os
 - **`docs/budget.md`**: income, fixed bills, living costs, and the monthly margin. Claude keeps it.
 - **`docs/debts.md`**: every balance, its rate, and the payoff order. Claude keeps it.
 - **`docs/truck_plan.md`**: the 2027 Silverado ZR2 decision, the numbers, and the go/no-go gate.

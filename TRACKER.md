@@ -22,3 +22,5 @@
 | FIN-013 | AFM delete on the '09 (full: lifters, cam, valley cover, tune) at an LS shop | OPEN | Thomas | winter 2026–27 | `truck_plan.md` §5 |
 | FIN-014 | Property tax set-aside $150/mo for the Oct 2027 bill (first year not covered by H-3) | OPEN | Thomas | Feb 2027 onward | `budget.md` §2 |
 | FIN-015 | Create the Finance project in Claude and connect this repo | OPEN | Thomas | — | Thomas Dec 9: "also a project?" |
+| FIN-016 | **Mortgage rate:** the Nov 12 Loan Estimate was 7.188%, not locked. Budget plans at that. Confirm whether it locked and at what → `budget.md` §2 | WAITING | CrossCountry (CD due Dec 17); Grok watches | Dec 17 | ops-hub NOW.md Nov 11; FIN-005 |
+| FIN-017 | Register this repo across the system: life-os README map + HEALTH coverage + CURRENT-STATE; ops-hub REPOS.md row; ashling-house README link. Branches pushed Dec 9; Thomas merges. | WAITING | Thomas (merge) | — | Thomas Dec 9: "use rules from other projects/repos" |

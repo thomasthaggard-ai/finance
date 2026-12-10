@@ -16,11 +16,11 @@ Weekly pay means 4 checks some months and 5 in others. Budget on 4.33 ($9,900); 
 
 | Item | Monthly | Source |
 |---|---|---|
-| P&I: $365,960, VA, 0 down, 30 yr | **$2,313 (est @ 6.50%)** | Loan amount from ashling-house affordability notes. Rate not in mail or repo yet; the Closing Disclosure is due Thu Dec 17. At 6.25% → $2,253; 6.75% → $2,374; 7.00% → $2,435. **(input)** replace with the CD figure. |
+| P&I: $365,960, VA, 0 down, 30 yr | **$2,481 (est @ 7.188%)** | Loan amount from ashling-house affordability notes. **7.188% is the Nov 12 Loan Estimate rate, not locked** (ops-hub NOW.md). Planning at that number until the Closing Disclosure (due Thu Dec 17) says otherwise. If it locks lower: 6.50% → $2,313; 6.75% → $2,374; 7.00% → $2,435. **(input)** replace with the CD figure. |
 | Property tax | $0 after H-3 | Alabama 100% P&T disabled-vet homestead exemption. File after the deed records (ashling-house ASH-023; county cutoff Dec 31). **First bill, due Oct 2027, is not exempt** (ashling-house affordability notes): set aside **$150/mo** for it in year one. |
 | Homeowners: Alfa HO5 | $155 | $1,859/yr quote (ashling-house quotes_2026-10-19). Escrowed or paid annually; either way it is $155/mo of money. |
 | HOA, Kinsley | $125 (est) | ashling-house affordability notes. **(input)** confirm the dues and whether they are monthly, quarterly, or annual. |
-| **House total** | **~$2,745** (incl. the $150 tax set-aside) | First payment **Feb 1, 2027** (closing Dec 22 skips January). |
+| **House total** | **~$2,911** (incl. the $150 tax set-aside) | First payment **Feb 1, 2027** (closing Dec 22 skips January). Conditional approval Dec 7; clear to close pending. |
 
 ## 3. Fixed obligations
 
@@ -52,18 +52,18 @@ Replace with real numbers after Feb and Mar bills land.
 | | Monthly |
 |---|---|
 | Net income | $14,230 |
-| House (incl. tax set-aside) | −$2,745 |
+| House (incl. tax set-aside), planned at 7.188% | −$2,911 |
 | Child support | −$2,188 |
 | Havertys | −$350 |
 | '09 insurance + internet | −$193 |
 | Living | −$2,150 |
-| **Margin before Amex and truck** | **~$6,600** |
+| **Margin before Amex and truck** | **~$6,440** |
 | Amex payoff, Jan–Mar (see `debts.md`) | −$2,500 |
-| **Margin during payoff** | **~$4,100** |
+| **Margin during payoff** | **~$3,940** |
 | Truck + insurance, from ~May (see `truck_plan.md`) | −$1,660 |
-| **Margin after Amex is gone, with the truck** | **~$4,900** |
+| **Margin after Amex is gone, with the truck** | **~$4,780** |
 
-**Rule (AGENTS §4):** margin under about $3,000 is a FLAG. With the numbers above, the truck is fine once Amex is at $0. The truck on top of Amex at the same time still clears $3,000, but only just, and with every living-cost line still a guess. That is why Amex goes first.
+**Rule (AGENTS §4):** margin under about $3,000 is a FLAG. With the numbers above, the truck is fine once Amex is at $0. Truck and Amex at the same time would be ~$2,280, under the line. That is why Amex goes first, and why the truck waits for March.
 
 ## 6. Cash events (not monthly)
 
